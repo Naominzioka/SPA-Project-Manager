@@ -1,0 +1,36 @@
+.project-container {
+    display: flex;
+    flex-direction: row;
+    align-content: flex-start;
+    justify-content: flex-start;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    padding: 8px;
+}
+
+.project-container p {
+    color: black;
+}
+
+.project-container h3 {
+    color: black;
+}
+
+.project-container img {
+    width: 100px;
+    height: 100px;
+    border-radius: 8px;
+}
+
+.project-detail {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    margin-left: 16px;
+    text-align: start;
+    gap: 8px;
+}
+
+.project-detail p, .project-detail h3 {
+    margin: 0;
+}
